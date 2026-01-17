@@ -1,0 +1,32 @@
+Maven / Java
+
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+IntelliJ IDEA
+
+.idea/
+*.iml
+*.iws
+
+VS Code
+
+.vscode/
+
+Mac OS
+
+.DS_Store
+
+Node.js (Mock API)
+
+node_modules/
+npm-debug.log
+mock-api/node_modules/
+
+Postgres Data (If mapped locally)
+
+postgres-data/
