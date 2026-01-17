@@ -1,5 +1,3 @@
-Here is the **README.md** content directly in the chat. You can copy the code block below and paste it into your `README.md` file.
-
 # High-Throughput Data Synchronizer 🚀
 
 A robust, distributed pipeline designed to synchronize data from an unstable external source to a persistent database using event-driven architecture.
